@@ -1,6 +1,6 @@
 Welcome to the chessInCommandWindow wiki!
 
-This program is a "Thai chess" game in command window. Play by input a location of the one you want to move, which kind of pawn and where you want it to be. Algorithmically the program check for some certain input issue like illegal move, location mismatch the pawn type and making move more than once on the same side.
+This program is a **"Thai chess"** game in command window. Play by input a location of the one you want to move, which kind of pawn and where you want it to be. Algorithmically the program check for some certain input issue like illegal move, location mismatch the pawn type and making move more than once on the same side.
 
 Picking the location of the pawn by given the 8 row (a-h) and 8 column 1-8 combining them to get 64 block in chess board 
 likewise.
