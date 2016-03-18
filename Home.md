@@ -28,7 +28,7 @@ h
 
 ![screen shot picture](https://raw.githubusercontent.com/SuperCipher/chessInCommandWindow/0bd47b37d1dd83873342c5e36f0551a173a8d76e/moveExample.png)
 
-"b 6" is the location of pawn "1" is the turn number(switching from 1-2) "b 5" is the location of where you want your pawn to be.
+"b 6" is the location of pawn. "1" is the turn number(switching from 1-2). "b 5" is the location of where you want your pawn to be.
 
 
 
